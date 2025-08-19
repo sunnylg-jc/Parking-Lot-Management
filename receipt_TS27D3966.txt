@@ -7,4 +7,4 @@ Slot Number   : 3
 Entry Time    : 10:00
 Exit Time     : 19:00
 Duration (hrs): 9.00
-Charges       : Rs. 450.00/-only
+Charges       : Rs. 450.00/-only 
